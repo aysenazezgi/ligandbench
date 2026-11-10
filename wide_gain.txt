@@ -1,0 +1,41 @@
+R2 alani: 'metrics.r2'   |  ratio=0.25  |  dizin=results_fs4
+
+=== TUNING KAZANCI (wide - asymmetric) | random (Holm ailesi = 6) ===
+ * cb     d=+0.0992  [+0.0918, +0.1065]  wins=20/20  W p=0.0000  NB p=0.0000
+ * xgb    d=+0.0333  [+0.0279, +0.0388]  wins=20/20  W p=0.0000  NB p=0.0000
+ * dt     d=+0.0286  [+0.0103, +0.0468]  wins=20/20  W p=0.0000  NB p=0.0078
+ * knn    d=+0.0231  [+0.0130, +0.0332]  wins=19/20  W p=0.0000  NB p=0.0005
+ * svm    d=+0.0216  [+0.0102, +0.0330]  wins=20/20  W p=0.0000  NB p=0.0024
+ ~ mlp    d=+0.0159  [-0.0091, +0.0409]  wins=18/20  W p=0.0064  NB p=0.1998
+   * = her iki testte anlamli, ~ = yalnizca Wilcoxon
+
+=== karsilastirma icin (nested - asymmetric) | random (Holm ailesi = 6) ===
+ * cb     d=+0.0914  [+0.0835, +0.0994]  wins=20/20  W p=0.0000  NB p=0.0000
+ * xgb    d=+0.0304  [+0.0241, +0.0368]  wins=20/20  W p=0.0000  NB p=0.0000
+ * knn    d=+0.0231  [+0.0130, +0.0332]  wins=19/20  W p=0.0000  NB p=0.0005
+ * svm    d=+0.0216  [+0.0102, +0.0330]  wins=20/20  W p=0.0000  NB p=0.0024
+ ~ dt     d=+0.0174  [+0.0007, +0.0341]  wins=18/20  W p=0.0001  NB p=0.0843
+   mlp    d=-0.0007  [-0.0119, +0.0105]  wins=7/20  W p=1.0000  NB p=0.8969
+   * = her iki testte anlamli, ~ = yalnizca Wilcoxon
+
+=== TUNING KAZANCI (wide - asymmetric) | scaffold (Holm ailesi = 6) ===
+ * dt     d=+0.0905  [+0.0368, +0.1442]  wins=19/20  W p=0.0000  NB p=0.0068
+ * knn    d=+0.0573  [+0.0353, +0.0793]  wins=20/20  W p=0.0000  NB p=0.0001
+ * cb     d=+0.0513  [+0.0387, +0.0640]  wins=20/20  W p=0.0000  NB p=0.0000
+ * xgb    d=+0.0275  [+0.0165, +0.0385]  wins=20/20  W p=0.0000  NB p=0.0002
+ ~ mlp    d=+0.0270  [-0.0001, +0.0541]  wins=18/20  W p=0.0001  NB p=0.1015
+ ~ svm    d=+0.0050  [-0.0001, +0.0102]  wins=19/20  W p=0.0002  NB p=0.1015
+   * = her iki testte anlamli, ~ = yalnizca Wilcoxon
+
+=== karsilastirma icin (nested - asymmetric) | scaffold (Holm ailesi = 6) ===
+ * dt     d=+0.0911  [+0.0409, +0.1413]  wins=20/20  W p=0.0000  NB p=0.0043
+ * knn    d=+0.0573  [+0.0353, +0.0793]  wins=20/20  W p=0.0000  NB p=0.0001
+ * cb     d=+0.0439  [+0.0329, +0.0550]  wins=20/20  W p=0.0000  NB p=0.0000
+ * xgb    d=+0.0188  [+0.0086, +0.0290]  wins=20/20  W p=0.0000  NB p=0.0043
+ * svm    d=+0.0056  [+0.0016, +0.0096]  wins=20/20  W p=0.0000  NB p=0.0167
+   mlp    d=+0.0003  [-0.0273, +0.0279]  wins=9/20  W p=0.7087  NB p=0.9831
+   * = her iki testte anlamli, ~ = yalnizca Wilcoxon
+
+Not: 'wide - asymmetric', genis gridle olculen tuning kazancidir;
+makaledeki 'kazanc modele gore on kat degisiyor' iddiasi bununla da
+sinanir. Kazanclarin ORANI onemli, mutlak degeri degil.
