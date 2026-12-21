@@ -3,7 +3,7 @@
 Code, data splits, and results for the paper:
 
 > **Hyperparameter Tuning Alters Model Rankings in a Ligand-Only PDBbind Benchmark: A Controlled Study**
-> Ergin, A., Altılar, [other authors]. *Scientific Reports* (under review).
+> Ergin, A., Altılar, (under review).
 
 This repository contains everything needed to reproduce the ligand-only benchmark of classical machine learning algorithms for protein–ligand binding affinity prediction, including scaffold-disjoint splits, nested cross-validation, hyperparameter search configurations, and statistical analyses.
 
