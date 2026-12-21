@@ -93,10 +93,6 @@ If you use this code or the splits, please cite:
 
 ```bibtex
 @article{ergin2026ligandbench,
-  title   = {Hyperparameter Tuning Alters Model Rankings in a Ligand-Only PDBbind Benchmark: A Controlled Study},
-  author  = {Ergin, A. and Altılar and [other authors]},
-  journal = {Scientific Reports},
-  year    = {2026},
   note    = {Under review}
 }
 ```
