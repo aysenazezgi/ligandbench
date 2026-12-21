@@ -1,0 +1,11 @@
+# Direct dependencies for build_fs4.py and nested_cv scripts.
+# Original experiment package versions were not recorded in the result JSONs.
+# RDKit is pinned to the current inspection environment (217 descriptors +
+# 167 MACCS bits); exact equivalence to the original environment is unverified.
+numpy
+pandas
+scipy
+rdkit==2025.9.4
+scikit-learn>=1.4
+xgboost
+catboost
