@@ -80,8 +80,7 @@ python src/analyze.py
 ```
 
 > Replace the script names and arguments above with the real ones from `src/`.
-
-Runs were executed on [TRUBA / hardware details]. Expected runtime: [X hours].
+Nested cross-validation runs were executed on the TRUBA HPC cluster.
 
 ## Results
 
